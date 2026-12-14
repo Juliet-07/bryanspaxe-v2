@@ -6,7 +6,7 @@ export const company = {
   tagline: "Simplified engineering procurement and process automation services. Your performance, our priority.",
   phones: ["+234 817 283 9005", "+234 706 559 1504"],
   emails: { general: "info@bryanspaxe.com", sales: "sales@bryanspaxe.com" },
-  address: "7, Block 80B, Plot 3502H, Alh. Kazeem Street, Divine Estate, Amuwo-Odofin, Lagos",
+  address: "Block 80B, Plot 3502H, Alh. Kazeem Street, Divine Estate, Amuwo-Odofin, Lagos",
   addressShort: "Amuwo-Odofin, Lagos",
   hours: "Mon–Fri 8:00–17:00 · Sat–Sun closed",
   linkedin: "https://www.linkedin.com/company/bryanspaxe-integrated-services-limited/",
